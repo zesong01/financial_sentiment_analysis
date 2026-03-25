@@ -1,0 +1,31 @@
+sentence,true_label,n_models_wrong,pred_NaiveBayes,pred_SVM_Linear,pred_SVM_RBF,pred_RandomForest,pred_MLP
+Operating loss increased to EUR 17mn from a loss of EUR 10.8 mn in 2005 .,negative,5,positive,positive,positive,positive,positive
+"The prosecutor is also demanding Outokumpu pay a fine of EUR 800,000 at most .",negative,5,neutral,neutral,neutral,neutral,neutral
+"Incap Contract Manufacturing Services Pvt Ltd , a subsidiary of Incap Corporation of Finland , plans to double its revenues by 2007-2008 .",positive,5,neutral,neutral,neutral,neutral,neutral
+"The contracts of the employees , 96 of whom are blue-collar workers , will be ended between March and August 2011 .",negative,5,neutral,neutral,neutral,neutral,neutral
+"The 50-50 joint venture , to be called Nokia Siemens Networks , will be comprised of Nokia 's network business group and Siemens ' carrier-related ope",positive,5,neutral,neutral,neutral,neutral,neutral
+"`` Small firms are suffering at the moment because they are likely to have money trouble , '' he added .",negative,5,neutral,neutral,neutral,neutral,neutral
+"Food sales totalled EUR 323.5 mn in October 2009 , representing a decrease of 5.5 % from October 2008 .",negative,5,positive,positive,positive,positive,neutral
+"India 's trade with Russia currently stands at four billion dollars , growing 9.6 per cent in fiscal 2007 .",positive,5,neutral,neutral,neutral,neutral,neutral
+"Fiskars has a strong portfolio of international brands , which include Fiskars , Iittala , Gerber , Silva and Buster .",positive,5,neutral,neutral,neutral,neutral,neutral
+"Previously , it projected the figure to be slightly lower than in 2009 .",neutral,5,negative,negative,negative,negative,negative
+Sales fell abroad but increased in Finland .,neutral,5,negative,negative,negative,positive,negative
+The company said that sales in the three months to the end of March slid to EUR86 .4 m US$ 113.4 m from EUR91 .2 m last year .,negative,5,positive,positive,positive,positive,positive
+According to Deputy MD Pekka Silvennoinen the aim is double turnover over the next three years .,positive,5,neutral,neutral,neutral,neutral,neutral
+Net loss in the same period in 2009 was euro18 .6 million .,neutral,5,positive,positive,negative,positive,positive
+"29 September , 2010 Finnish waste management and recycling company Lassila & Tikanoja expands its operations in Russia by introducing its recently com",positive,5,neutral,neutral,neutral,neutral,neutral
+Relations with the City have been further damaged by comments from Mr Ashley criticising City investors and analysts as `` cry babies '' .,negative,5,neutral,neutral,neutral,neutral,neutral
+"Agricultural newspaper Maaseudun Tulevaisuus had 318,000 readers , representing a decrease of 6 % .",negative,5,neutral,neutral,neutral,neutral,neutral
+"The two companies will also partner in further developing Raiso 's cholesterol lowering brand , Benecol .",positive,5,neutral,neutral,neutral,neutral,neutral
+The company is also featured in the Ethibel Pioneer Investment Register and included in Innovest 's Global 100 list of the world 's most sustainable c,positive,5,neutral,neutral,neutral,neutral,neutral
+"According to the company , in addition to normal seasonal fluctuation the market situation has weakened during autumn 2008 .",negative,5,neutral,neutral,neutral,neutral,neutral
+"The airline has ordered nine Airbus A350-900 aircraft with deliveries from 2011 , and in doing so becomes the lead airline for the latest variant of R",positive,5,neutral,neutral,neutral,neutral,neutral
+Finnish Bank of +àland will launch its long-term pension savings account at the beginning of June 2010 .,neutral,5,positive,positive,positive,positive,positive
+NORDIC BUSINESS REPORT-26 June 2006-Metso Corporation wins EUR50m equipment order in Australia -® 1998-2006 M2 COMMUNICATIONS LTD The Finnish engineer,positive,5,neutral,neutral,neutral,neutral,neutral
+EBIT margin was up from 1.4 % to 5.1 % .,positive,5,negative,neutral,negative,neutral,neutral
+"Profit for the period was EUR 9.8 mn , up from EUR 6.0 mn in 2004 .",positive,5,negative,negative,negative,negative,negative
+"Finnish flexible packaging manufacturer Suominen Corporation reports net sales of EUR 54.5 mn in the first quarter of 2008 , compared with EUR 54.3 mn",positive,5,negative,negative,negative,negative,negative
+Finnish Bore that is owned by the Rettig family has grown recently through the acquisition of smaller shipping companies .,positive,5,neutral,neutral,neutral,neutral,neutral
+"The competition was received with great enthusiasm by the employees , he goes on .",positive,5,neutral,neutral,neutral,neutral,neutral
+The optimization of the steel components heating process will reduce the energy consumption .,positive,5,neutral,neutral,neutral,neutral,neutral
+The combination of all services enabling us to offer a complex and strengthened service chain not only limited to the Baltic port connections but also,positive,5,neutral,neutral,neutral,neutral,neutral

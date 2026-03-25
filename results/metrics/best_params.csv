@@ -1,0 +1,6 @@
+model,cv_f1_macro,alpha,fit_prior,estimator__C,estimator__class_weight,C,class_weight,gamma,max_depth,min_samples_split,n_estimators,learning_rate_init,hidden_layer_sizes,activation
+NaiveBayes,0.7030189380690529,0.1,True,,,,,,,,,,,
+SVM_Linear,0.7318609699566212,,,10.0,,,,,,,,,,
+SVM_RBF,0.7418789247229021,,,,,50.0,balanced,0.01,,,,,,
+RandomForest,0.6890423982827412,,,,,,balanced,,,5.0,200.0,,,
+MLP,0.7214294565184994,0.01,,,,,,,,,,0.01,"(128, 64)",relu

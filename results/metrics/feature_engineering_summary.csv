@@ -1,0 +1,11 @@
+setting,value
+N-gram range,"(1, 2)"
+Max features,"10,000"
+Min DF,2
+Max DF,0.95
+Sublinear TF,True
+Final vocab size,"4,977"
+Train shape,"(2412, 4977)"
+Val shape,"(517, 4977)"
+Test shape,"(517, 4977)"
+Train sparsity,0.9971
